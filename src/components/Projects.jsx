@@ -37,7 +37,7 @@ const projectsData = [
       'BumiBaik has the noble goal of helping individuals calculate their carbon footprint through the BumiBaik application by summing up individual variables of petrol costs, LPG gas costs, and monthly electricity costs, engaging in tree planting programs, and voluntarily adopting these trees to absorb carbon emissions, ensuring a balance between carbon produced and absorbed (carbon neutral). Not only that, as a green company, BumiBaik shares information and tries to educate the public about the impact of carbon emissions on the environment and raises public awareness of the problem of climate change which can threaten the survival of living things.',
 
     image:
-      'https://bumibaik.com/landing/images/home/bumibaik.jpg',
+      'https://www.bumibaik.com/assets/bumibaiklogo2-Cy5-hJBe.png',
 
     tech: ['Laravel', 'Redis', 'Midtrans'],
 

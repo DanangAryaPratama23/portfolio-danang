@@ -1,10 +1,10 @@
 import { useEffect, useState } from 'react'
 import { FaBars, FaTimes } from 'react-icons/fa'
+import logo from '../assets/Logo.png'
 
 function Navbar() {
 
   const [activeSection, setActiveSection] = useState('home')
-
   const [menuOpen, setMenuOpen] = useState(false)
 
   const menuItems = [
@@ -47,19 +47,28 @@ function Navbar() {
 
   }, [])
 
+
   return (
 
     <nav className="fixed top-0 left-0 w-full z-50 bg-slate-950/70 backdrop-blur-xl border-b border-slate-900">
 
       <div className="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
 
-        {/* Logo */}
-        <a
-          href="#home"
-          className="text-3xl font-bold text-blue-400"
-        >
-          Dann
-        </a>
+
+        <a href="#home" className="flex items-center gap-3">
+
+  <img
+    src={logo}
+    alt="Logo"
+    className="w-10 h-10"
+  />
+
+  <span className="text-3xl font-bold text-yellow-400">
+    Dann
+  </span>
+
+</a>
+
 
         {/* Desktop Menu */}
         <div className="hidden md:flex items-center gap-10">
@@ -81,7 +90,6 @@ function Navbar() {
 
               {item}
 
-              {/* Underline */}
               <span
                 className={`absolute left-0 -bottom-2 h-[2px] bg-blue-400 transition-all duration-300
 
@@ -99,6 +107,7 @@ function Navbar() {
 
         </div>
 
+
         {/* Mobile Button */}
         <button
           onClick={() => setMenuOpen(!menuOpen)}
@@ -113,7 +122,9 @@ function Navbar() {
 
         </button>
 
+
       </div>
+
 
       {/* Mobile Menu */}
       <div
@@ -155,7 +166,9 @@ function Navbar() {
 
       </div>
 
+
     </nav>
+
   )
 }
 
