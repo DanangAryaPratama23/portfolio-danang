@@ -38,7 +38,7 @@ function Home() {
 
             {/* Description */}
             <p className="mt-8 text-slate-400 text-base md:text-lg leading-8 max-w-2xl mx-auto lg:mx-0">
-              I am an active 6th-semester Informatics  student at Universitas Bhineka Nusantara Malang. I have strong problem-solving  skills, with the ability to analyze issues 
+              I am an active 7th-semester Informatics  student at Universitas Bhineka Nusantara Malang. I have strong problem-solving  skills, with the ability to analyze issues 
 systematically and find efficient solutions.  I enjoy learning new things, am highly adaptable, and can work effectively both independently and as part of a team.
             </p>
 

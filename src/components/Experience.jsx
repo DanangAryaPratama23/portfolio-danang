@@ -1,30 +1,31 @@
 const experienceData = [
   {
-    year: '2025 - ',
+    year: '2026',
+
+    company: 'PT Digital Bisnis Inovasi',
+
+    position: 'Backend Developer Intern',
+
+    description:
+      'I am an intern at the PT Digital Bisnis Inovasi (Ubhinus Business Incubator) as a back end developer and working on a ticket management website.',
+
+    logo:
+      'https://ubhinus.ac.id/wp-content/uploads/2025/03/main-logo.png',
+  },
+  {
+    year: '2026',
 
     company: 'Tagame Foundation',
 
-    position: 'Pengajar',
+    position: 'Instructor',
 
     description:
       'Teaching Programming and UI/UX design at SMA PJ Global School',
 
     logo:
-      'https://tagame.id/logos/logo-dark.png',
+      'https://tagame.id/logos/logo_new.png',
   },
-  {
-    year: '2026 - ',
-
-    company: 'Pusat Bisnis Ubhinus',
-
-    position: 'Backend Developer Intern',
-
-    description:
-      'Currently I am an intern at the Ubhinus Business Center as a back end developer and working on a ticket management website.',
-
-    logo:
-      'https://ubhinus.ac.id/wp-content/uploads/2025/03/main-logo.png',
-  },
+  
 
   {
     year: '2025 - 2026',

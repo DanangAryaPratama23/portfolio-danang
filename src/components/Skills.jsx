@@ -36,14 +36,14 @@ const skillsData = [
 
       {
         name: 'ASP.NET',
-        percentage: '80%',
-        width: '80%',
+        percentage: '70%',
+        width: '70%',
       },
 
       {
         name: 'Go',
-        percentage: '70%',
-        width: '70%',
+        percentage: '85%',
+        width: '85%',
       },
     ],
   },

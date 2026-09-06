@@ -2,7 +2,7 @@ const educationData = [
   {
     year: '2023-2027',
 
-    school: 'Universitas Bhinneka Nusantara',
+    school: 'University of Bhinneka Nusantara',
 
     major: 'Informatika',
 
