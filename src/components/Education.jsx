@@ -7,7 +7,7 @@ const educationData = [
     major: 'Informatika',
 
     description:
-      'I have been majoring in Informatics at Ubhinus Malang since 2023. I learn about web development, mobile development, desktop developmwnt, data analyst, machine learning, etc. Alongside academic learning, I also take part in several organization activities.',
+      'I have been majoring in Informatics at Ubhinus Malang since 2023. I learn about web development, mobile development, desktop development, data analyst, machine learning, etc. Alongside academic learning, I also take part in several organization activities.',
 
     logo:
       'https://ubhinus.ac.id/wp-content/uploads/2025/03/main-logo.png',

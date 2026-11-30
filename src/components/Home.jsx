@@ -32,20 +32,15 @@ function Home() {
             </h1>
 
             {/* Subtitle */}
-            <h2 className="mt-6 text-lg md:text-2xl font-semibold text-slate-200">
-              Student • Web Developer • Instructor
-            </h2>
+<h2 className="mt-6 text-lg md:text-2xl font-semibold text-yellow-400">
+  Student • Software Developer • Instructor
+</h2>
 
             {/* Description */}
-            <p className="mt-8 text-slate-400 text-base md:text-lg leading-8 max-w-2xl mx-auto lg:mx-0">
-              I am an active 7th-semester Informatics  student at Universitas Bhineka Nusantara Malang. I have strong problem-solving  skills, with the ability to analyze issues 
-systematically and find efficient solutions.  I enjoy learning new things, am highly adaptable, and can work effectively both independently and as part of a team.
+            <p className="mt-8 text-slate-400 text-base md:text-lg leading-6 max-w-2xl mx-auto lg:mx-0">
+              Final-year Informatics student specializing in backend development, with professional experience at PT Bingkai Karya Nusantara and PT Digital Bisnis Inovasi using Laravel and PostgreSQL. Experienced Coding Instructor at Tagame Foundation, teaching web development, UI/UX design, and machine learning. Proficient in various programming technologies and skilled in leveraging AI agents to streamline development workflows, accelerate coding, and improve debugging efficiency.
             </p>
 
-            <p className="mt-5 text-slate-400 text-base md:text-lg leading-8 max-w-2xl mx-auto lg:mx-0">
-              
-Basically my background is IT, but I also  have various interests such as sports, culinary, history, and digital content
-            </p>
 
             {/* Social Media */}
             <div className="mt-10 flex items-center justify-center lg:justify-start gap-4">
@@ -78,7 +73,7 @@ Basically my background is IT, but I also  have various interests such as sports
 
               {/* Email */}
               <a
-                href="mailto:danang.pratama.132@gmail.com"
+                href="mailto:danang.arya.pratama.23@gmail.com"
                 className="w-12 h-12 rounded-xl border border-slate-700
                 hover:border-cyan-400 transition duration-300
                 flex items-center justify-center

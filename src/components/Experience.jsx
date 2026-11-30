@@ -1,17 +1,5 @@
 const experienceData = [
-  {
-    year: '2026',
-
-    company: 'PT Digital Bisnis Inovasi',
-
-    position: 'Backend Developer Intern',
-
-    description:
-      'I am an intern at the PT Digital Bisnis Inovasi (Ubhinus Business Incubator) as a back end developer and working on a ticket management website.',
-
-    logo:
-      'https://ubhinus.ac.id/wp-content/uploads/2025/03/main-logo.png',
-  },
+  
   {
     year: '2026',
 
@@ -20,12 +8,25 @@ const experienceData = [
     position: 'Instructor',
 
     description:
-      'Teaching Programming and UI/UX design at SMA PJ Global School',
+      'Teaching web development fundamentals (HTML, CSS, and JavaScript), UI/UX design using Figma, and machine learning using PictoBlox and Python through hands-on learning activities and practical projects on SMA PJ Global School.',
 
     logo:
       'https://tagame.id/logos/logo_new.png',
   },
-  
+
+  {
+    year: '2026',
+
+    company: 'PT Digital Bisnis Inovasi',
+
+    position: 'Backend Developer Intern',
+
+    description:
+      'Developed a web-based ticketing system using Laravel 11 and PostgreSQL, handling backend functionality, database management, and frontend development for selected features.',
+
+    logo:
+      'https://ubhinus.ac.id/wp-content/uploads/2025/03/main-logo.png',
+  },  
 
   {
     year: '2025 - 2026',
@@ -35,7 +36,7 @@ const experienceData = [
     position: 'Backend Developer Intern',
 
     description:
-      'My team and I worked on rebuilding the BumiBaik application and website, a carbon footprint calculation and tree planting platform. For my job desk, I created a database and API. The framework that I use myself is Laravel 12 and a PostgreSQL database. Apart from the main job desk, I also participated several times with the creative team to create company content.',
+      'Developed and maintained backend services for the Bumi Baik application and website using Laravel 12 and PostgreSQL, implementing RESTful APIs, JWT authentication, role-based access control, Midtrans payment integration, QR code generation for tree identification, and Redis to optimize backend performance.',
 
     logo:
       'https://bingkaikarya.com/wp-content/uploads/2022/07/Bingkai-Karya-Logo-1-1-1024x1024.png',
