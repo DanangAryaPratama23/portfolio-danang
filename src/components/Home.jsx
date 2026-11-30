@@ -9,7 +9,7 @@ function Home() {
     >
       {/* pt-32 di mobile → clearance navbar (±96px) + ruang napas
           lg:py-20 → desktop tetap seperti sebelumnya */}
-      <div className="max-w-7xl mx-auto px-6 lg:px-10 w-full pt-32 pb-20 lg:py-20">
+      <div className="max-w-7xl mx-auto px-6 lg:px-10 w-full pt-32 pb-20">
         <div className="grid lg:grid-cols-2 gap-16 items-center">
           {/* LEFT CONTENT */}
           <div className="order-2 lg:order-1 text-center lg:text-left">
